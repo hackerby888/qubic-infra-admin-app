@@ -1084,7 +1084,7 @@ export default function DeployManagement() {
                                                             e.target.value
                                                         )
                                                     }
-                                                    placeholder="custom bob config (json)"
+                                                    placeholder={`custom bob config (json), e.g. {"node-alias": "MY-BOB", "node-seed": "...", "allow-peer-discovery": false}`}
                                                 />
                                             </Field>
                                             <Field>
@@ -1100,8 +1100,7 @@ export default function DeployManagement() {
                                                             e.target.value
                                                         )
                                                     }
-                                                    placeholder={`maxmemory 8gb
-maxmemory-policy allkeys-lru`}
+                                                    placeholder={`maxmemory 16gb`}
                                                 />
                                             </Field>
                                             <Field>
@@ -1117,8 +1116,7 @@ maxmemory-policy allkeys-lru`}
                                                             e.target.value
                                                         )
                                                     }
-                                                    placeholder={`rocksdb.ttl 1814400
-                                                        `}
+                                                    placeholder={`rocksdb.ttl 1296000`}
                                                 />
                                             </Field>
                                             <Field>
