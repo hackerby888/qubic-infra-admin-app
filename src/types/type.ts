@@ -14,6 +14,7 @@ export interface LiteNodeTickInfo {
     isPrivate: boolean;
     groupId: string;
     isSavingSnapshot: boolean;
+    instructionSet?: string;
 }
 
 export interface BobNodeTickInfo {

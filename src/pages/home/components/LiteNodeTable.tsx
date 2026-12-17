@@ -160,6 +160,15 @@ export default function LiteNodeTable({
                                         </TableCell>
                                         <TableCell>
                                             {aliasMap[stat.server] || "N/A"}
+                                            {stat.instructionSet ===
+                                                "avx512" && (
+                                                <Badge
+                                                    className="ml-1"
+                                                    variant="outline"
+                                                >
+                                                    A512
+                                                </Badge>
+                                            )}
                                         </TableCell>
                                     </>
                                 )}
